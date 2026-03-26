@@ -24,3 +24,42 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/*
+  CSS mask defaults to alpha. Black and white in an SVG are both alpha=1, so the
+  mask never “cuts a hole” and the overlay stays solid black. Luminance uses
+  brightness: white keeps the overlay, black reveals the layer underneath.
+*/
+.arch-reveal-overlay {
+  mask-mode: luminance;
+  -webkit-mask-mode: luminance;
+  -webkit-mask-source-type: luminance;
+}
+
+@keyframes footer-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.footer-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: footer-marquee 45s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-marquee-track {
+    animation: none;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-marquee-track ul[aria-hidden="true"] {
+    display: none;
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <!-- White = black overlay visible; black = hole (photo shows through). -->
+  <!-- Tombstone: ~33% narrower than original (w 442→296, R 221→148), center x=379. -->
+  <rect width="1440" height="900" fill="white" />
+  <path
+    fill="black"
+    d="M231 781 L231 400 A148 148 0 0 1 379 252 A148 148 0 0 1 527 400 L527 781 Z"
+  />
+</svg>
