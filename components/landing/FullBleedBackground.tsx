@@ -69,12 +69,12 @@ export function FullBleedBackground() {
         >
           <div className="relative h-full w-full">
             <Image
-              src="/bg2.png"
+              src="/bg-new.webp"
               alt=""
               fill
               priority
               sizes="100vw"
-              className="object-cover brightness-50"
+              className="object-cover scale-80"
             />
           </div>
         </div>

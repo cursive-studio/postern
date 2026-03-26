@@ -24,7 +24,7 @@ export function HeroContent() {
         <p className="mt-8 text-center lg:mt-10">
           <a
             href="#learn-more"
-            className="inline-flex h-[53px] w-full md:max-w-[263px] items-center justify-center hover:rounded-t-4xl bg-[#ffe76f] px-6 text-center text-base font-normal uppercase tracking-wide text-black transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ffe76f] lg:min-h-12 lg:min-w-48 lg:px-8 lg:text-xl lg:font-semibold"
+            className="inline-flex py-2 w-full items-center justify-center hover:rounded-t-4xl bg-[#ffe76f] px-6 text-center text-sm font-normal uppercase tracking-wide text-black transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ffe76f] lg:min-h-12 lg:min-w-48 lg:px-8 lg:text-xl lg:font-semibold"
           >
             Learn More
           </a>
